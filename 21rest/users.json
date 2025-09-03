@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "age": 30,
+    "isActive": true,
+    "roles": ["user", "admin"],
+    "address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "country": "USA"
+    },
+    "createdAt": "2023-09-03T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "age": 25,
+    "isActive": true,
+    "roles": ["user"],
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "London",
+      "country": "UK"
+    },
+    "createdAt": "2023-09-02T15:30:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Bob Johnson",
+    "email": "bob.j@example.com",
+    "age": 35,
+    "isActive": false,
+    "roles": ["user", "moderator"],
+    "address": {
+      "street": "789 Pine Rd",
+      "city": "Sydney",
+      "country": "Australia"
+    },
+    "createdAt": "2023-09-01T08:15:00Z"
+  }
+]
